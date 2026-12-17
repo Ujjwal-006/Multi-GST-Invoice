@@ -1,0 +1,90 @@
+{
+  "failures": [
+    {
+      "filename": "pdfs/clean_001.pdf",
+      "error": "LLM_PROVIDER is set to 'gemini', but GEMINI_API_KEY is not configured in .env. Set GEMINI_API_KEY in gst-invoice-inbox/.env (or switch LLM_PROVIDER to openai or ollama).",
+      "failed_fields": [
+        "supplier_gstin",
+        "buyer_gstin",
+        "invoice_number",
+        "invoice_date",
+        "place_of_supply_code",
+        "taxable_total",
+        "cgst_total",
+        "sgst_total",
+        "igst_total",
+        "round_off",
+        "grand_total"
+      ]
+    },
+    {
+      "filename": "pdfs/clean_002.pdf",
+      "error": "LLM_PROVIDER is set to 'gemini', but GEMINI_API_KEY is not configured in .env. Set GEMINI_API_KEY in gst-invoice-inbox/.env (or switch LLM_PROVIDER to openai or ollama).",
+      "failed_fields": [
+        "supplier_gstin",
+        "buyer_gstin",
+        "invoice_number",
+        "invoice_date",
+        "place_of_supply_code",
+        "taxable_total",
+        "cgst_total",
+        "sgst_total",
+        "igst_total",
+        "round_off",
+        "grand_total"
+      ]
+    },
+    {
+      "filename": "pdfs/clean_003.pdf",
+      "error": "LLM_PROVIDER is set to 'gemini', but GEMINI_API_KEY is not configured in .env. Set GEMINI_API_KEY in gst-invoice-inbox/.env (or switch LLM_PROVIDER to openai or ollama).",
+      "failed_fields": [
+        "supplier_gstin",
+        "buyer_gstin",
+        "invoice_number",
+        "invoice_date",
+        "place_of_supply_code",
+        "taxable_total",
+        "cgst_total",
+        "sgst_total",
+        "igst_total",
+        "round_off",
+        "grand_total"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "filename": "pdfs/clean_001.pdf",
+      "file_type": "pdf",
+      "planted_errors": [],
+      "extraction_error": "LLM_PROVIDER is set to 'gemini', but GEMINI_API_KEY is not configured in .env. Set GEMINI_API_KEY in gst-invoice-inbox/.env (or switch LLM_PROVIDER to openai or ollama).",
+      "extraction_method": "pdf_text",
+      "ocr_confidence": "1.0000",
+      "predicted": null,
+      "fired_rules": [],
+      "expected_rules": []
+    },
+    {
+      "filename": "pdfs/clean_002.pdf",
+      "file_type": "pdf",
+      "planted_errors": [],
+      "extraction_error": "LLM_PROVIDER is set to 'gemini', but GEMINI_API_KEY is not configured in .env. Set GEMINI_API_KEY in gst-invoice-inbox/.env (or switch LLM_PROVIDER to openai or ollama).",
+      "extraction_method": "pdf_text",
+      "ocr_confidence": "1.0000",
+      "predicted": null,
+      "fired_rules": [],
+      "expected_rules": []
+    },
+    {
+      "filename": "pdfs/clean_003.pdf",
+      "file_type": "pdf",
+      "planted_errors": [],
+      "extraction_error": "LLM_PROVIDER is set to 'gemini', but GEMINI_API_KEY is not configured in .env. Set GEMINI_API_KEY in gst-invoice-inbox/.env (or switch LLM_PROVIDER to openai or ollama).",
+      "extraction_method": "pdf_text",
+      "ocr_confidence": "1.0000",
+      "predicted": null,
+      "fired_rules": [],
+      "expected_rules": []
+    }
+  ]
+}

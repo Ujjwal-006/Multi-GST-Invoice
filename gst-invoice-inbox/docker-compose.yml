@@ -1,0 +1,33 @@
+services:
+  app:
+    build: .
+    container_name: gst-invoice-inbox-app
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:////app/data/gst_inbox.db
+      - STORAGE_DIR=/app/data/storage
+      - INBOX_WATCH_DIR=/app/inbox_watch
+    volumes:
+      - ./data:/app/data
+      - ./inbox_watch:/app/inbox_watch
+    restart: unless-stopped
+
+  watcher:
+    build: .
+    container_name: gst-invoice-inbox-watcher
+    command: ["python", "-m", "app.services.watcher"]
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:////app/data/gst_inbox.db
+      - STORAGE_DIR=/app/data/storage
+      - INBOX_WATCH_DIR=/app/inbox_watch
+    volumes:
+      - ./data:/app/data
+      - ./inbox_watch:/app/inbox_watch
+    depends_on:
+      - app
+    restart: unless-stopped
